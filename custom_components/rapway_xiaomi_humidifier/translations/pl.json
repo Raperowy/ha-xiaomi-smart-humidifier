@@ -13,10 +13,21 @@
     },
     "error": {
       "cannot_connect": "Nie można połączyć się z nawilżaczem. Sprawdź IP, token i dostęp w sieci lokalnej.",
-      "invalid_token": "Token musi mieć dokładnie 32 znaki szesnastkowe."
+      "invalid_token": "Token musi mieć dokładnie 32 znaki szesnastkowe.",
+      "unsupported_model": "Ten model nie jest obsługiwany."
     },
     "abort": {
       "already_configured": "Ten nawilżacz jest już skonfigurowany."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ustawienia komunikacji",
+        "data": {
+          "update_interval": "Interwał odpytywania (sekundy, 30–300)"
+        }
+      }
     }
   }
 }

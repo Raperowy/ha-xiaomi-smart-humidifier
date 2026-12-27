@@ -23,13 +23,13 @@ BINARY_SENSORS = (
         "no_water",
         "No water",
         BinarySensorDeviceClass.PROBLEM,
-        lambda s: bool(s.water_shortage_fault),
+        lambda s: s.water_shortage_fault,
     ),
     BinaryDescription(
         "tank_detached",
         "Water tank detached",
         BinarySensorDeviceClass.PROBLEM,
-        lambda s: bool(s.tank_filed),
+        lambda s: s.tank_filed,
     ),
 )
 

@@ -8,7 +8,7 @@ from homeassistant.components.humidifier import (
     HumidifierEntityFeature,
 )
 
-from miio.integrations.humidifier.deerma.airhumidifier_jsqs import OperationMode
+from .device import OperationMode
 
 from .entity import XiaomiHumidifierEntity
 
@@ -39,6 +39,7 @@ class XiaomiSmartHumidifier(XiaomiHumidifierEntity, HumidifierEntity):
 
     def __init__(self, coordinator) -> None:
         super().__init__(coordinator, "humidifier")
+        self._attr_max_humidity = coordinator.device.max_humidity
 
     @property
     def is_on(self) -> bool:

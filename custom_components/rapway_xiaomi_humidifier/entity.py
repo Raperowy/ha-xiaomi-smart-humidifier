@@ -5,7 +5,7 @@ from __future__ import annotations
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import DOMAIN, MODEL, DEFAULT_NAME
+from .const import DOMAIN, DEFAULT_NAME
 
 
 class XiaomiHumidifierEntity(CoordinatorEntity):
@@ -20,5 +20,6 @@ class XiaomiHumidifierEntity(CoordinatorEntity):
             identifiers={(DOMAIN, coordinator.entry.entry_id)},
             name=DEFAULT_NAME,
             manufacturer="Xiaomi / Deerma",
-            model=MODEL,
+            model=coordinator.device.model,
+            sw_version=coordinator.device.firmware,
         )

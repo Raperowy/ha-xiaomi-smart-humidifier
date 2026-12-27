@@ -13,10 +13,21 @@
     },
     "error": {
       "cannot_connect": "Cannot communicate with the humidifier. Check IP, token and local network access.",
-      "invalid_token": "Token must contain exactly 32 hexadecimal characters."
+      "invalid_token": "Token must contain exactly 32 hexadecimal characters.",
+      "unsupported_model": "This humidifier model is not supported."
     },
     "abort": {
       "already_configured": "This humidifier is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Communication settings",
+        "data": {
+          "update_interval": "Polling interval (seconds, 30–300)"
+        }
+      }
     }
   }
 }
